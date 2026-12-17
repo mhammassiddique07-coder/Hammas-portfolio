@@ -48,6 +48,8 @@ export const projects = [
     description: 'HS Collection Fashion & Lifestyle E-commerce Website',
     type: 'E-commerce',
     image: '/images/project-hs.jpg',
+    url: 'https://ecomapp-v1vi.netlify.app/',
+    live: true,
     // video: '/videos/hs-collection.mp4',
   },
   {
